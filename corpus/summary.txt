@@ -1,0 +1,109 @@
+All the text files chosen are movie reviews taken from the web. All the text files are in English. The texts were selected based on the following criteria: availability in English, full-length review format, publication on credible online platforms (news sites, blogs, review platforms), and comparable length to ensure consistency in linguistic analysis. The selected reviews cover a range of film genres to ensure diversity within the corpus while maintaining consistency in linguistic style. The reviews span publications from 2007 to 2026, providing temporal diversity in language use.
+All texts were stored as plain .txt files, with one review per file. No HTML tags or formatting elements were retained.
+The details of each of the files are provided below.
+
+
+1. The Perks of Being a Wallflower
+	Review published on September 10, 2012.
+	https://www.laineygossip.com/the-perks-of-being-a-wallflower-movie-review/
+	468 words; 2655 characters
+
+2. Dead Poets Society
+	Review published on October 19, 2023.
+	https://chscommunicator.com/87408/a-and-e/2023/10/dead-poets-society-review/
+	484 words; 2994 characters
+
+3. The Fault in Our Stars
+	Review published on June 6, 2014
+	https://www.theeagleonline.com/article/2014/06/movie-review-the-fault-in-our-stars
+	410 words; 2556 characters
+
+4. Me Before You
+	Review published on June 2, 2016
+	https://www.nytimes.com/2016/06/03/movies/me-before-you-review.html
+	488 words; 2828 characters
+
+5. Interstellar
+	Review published on October 31, 2014
+	https://www.flickfilosopher.com/2014/10/interstellar-movie-review-trading-worry-wonder.html
+	895 words; 5116 characters
+
+6. The Martian
+	Review published on October 5, 2015
+	https://www.indiependent.co.uk/film-review-the-martian/
+	501 words; 2813 characters
+
+7. Gravity 
+	Review published on October 3, 2013
+	https://www.studlife.com/cadenza/movies/2013/10/03/movie-review-gravity
+	709 words; 4041 characters
+
+8. Project Hail Mary
+	Review published on March 10, 2026
+	https://www.theguardian.com/film/2026/mar/10/project-hail-mary-review-ryan-goslings-charm-carries-unserious-last-ditch-space-mission
+	452 words; 2713 characters
+
+9. 10 Things I Hate About You
+	Review published on <unavailable>
+	https://themovieelite.com/10-things-i-hate-about-you-1999-review/
+	596 words; 3282 characters
+
+10. Definitely, Maybe
+	Review published on December 30, 2025
+	https://www.moviesarelife.com/reviews/definitely-maybe
+	316 words; 1821 characters
+
+11. Fight Club
+	Review published on March 13, 2024
+	https://www.theguardian.com/film/2024/mar/13/fight-club-review-prescient-tremendously-acted-classic-still-feels-overblown
+	535 words; 3350 characters
+
+12. Shutter Island
+	Review published on January 3, 2024
+	https://medium.com/@c.deacy73/review-of-shutter-island-martin-scorsese-2010-8cefe61f2ef9
+	382 words; 2247 characters
+
+13. Wall-E
+	Review published on July 18, 2008
+	https://www.theguardian.com/film/2008/jul/18/animation
+	508 words; 3022 characters
+
+14. Ratatouille
+	Review published on August 30, 2007
+	https://www.rogerebert.com/reviews/ratatouille-2007
+	725 words, 4110 characters
+
+15. Godzilla Minus 1
+	Review published on December 13, 2023
+	https://www.theguardian.com/film/2023/dec/13/godzilla-minus-one-review-rageful-monster-is-one-of-the-best-in-the-series
+	606 words, 3717 characters
+
+16. King Kong
+	Review published on February 24, 2021
+	https://100percentrock.com/2021/02/movie-review-king-kong-2005/
+	700 words; 4089 characters
+
+17. Superman
+	Review published on July 16, 2025
+	https://momentmag.com/film-review-superman/?srsltid=AfmBOorBk0yfS3oXE5W7jQWbZCZ24JOcmpvKU_heaN2dUe4YMwNMgmOT
+	754 words; 4429 characters
+
+18. Iron Man
+	Review published on May 2, 2008
+	https://eclipsemagazine.com/movie-review-iron-man-flies-but-doesnt-quite-soar/
+	664 words; 3683 characters
+
+19. Bohemian Rhapsody
+	Review published on October 29, 2025
+	https://www.thepennmoviegoer.com/movie-review/review-bohemian-rhapsody
+	533 words; 3200 characters
+
+20. Oppenheimer
+	Review published on July 22, 2023
+	https://www.theguardian.com/film/2023/jul/22/oppenheimer-review-christopher-nolan-volatile-biopic-is-a-towering-achievement-cillian-murphy
+	726 words; 4493 characters
+
+Training set: Documents 1 to 18
+Test set: Documents 19, 20 [Bohemian Rhapsody, Oppenheimer]
+
+The corpus consists of 20 documents, with 18 documents (approximately 90%) used for training and 2 documents (approximately 10%) used for testing.
